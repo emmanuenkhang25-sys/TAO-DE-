@@ -1,0 +1,6 @@
+{
+  "name": "AI Tạo Đề Thi Tiểu Học",
+  "description": "Ứng dụng tạo đề thi thông minh cho học sinh tiểu học (Lớp 1-5) theo chương trình Kết nối tri thức, hỗ trợ tải về PDF và tham khảo từ ảnh mẫu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
